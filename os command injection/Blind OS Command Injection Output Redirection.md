@@ -116,7 +116,7 @@ This returned a fast `200 OK` with the usual `{}` body in 928 milliseconds — e
 
 I checked Burp's Proxy history for the requests made when the storefront loaded product images, confirming the application retrieves images via a `GET /image?filename=<name>` endpoint pointing at the writable `/var/www/images/` folder (e.g., `filename=17.jpg`, `filename=24.jpg`).
 
-![Burp Proxy history showing GET /image?filename=X.jpg requests for product images](CMDI03_08_proxy_image_requests.png)
+![Burp Proxy history showing GET /image?filename=X.jpg requests for product images](images/Blind%20OS%20Command%20Injection%20Output%20Redirection/proxy_image_requests.png)
 
 I sent one of these baseline image requests to Repeater to use as a template for retrieving my own redirected output file later:
 
